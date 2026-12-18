@@ -8,24 +8,24 @@ dependencies = [
     "alembic==1.20.1",
     "apscheduler==3.11.3",
     "asyncpg==0.32.0",
-    "fastapi==0.165.0",
+    "fastapi==0.167.0",
     "httpx==0.29.0",
     "jinja2==3.1.6",
-    "pydantic-settings==2.16.3",
+    "pydantic-settings==2.16.4",
     "python-multipart==0.0.34",
     "itsdangerous==2.2.0",
-    "uvicorn[standard]==0.55.0",
+    "uvicorn[standard]==0.56.0",
 ]
 
 [dependency-groups]
 dev = [
     "coverage==7.18.0",
-    "prek==0.5.12",
+    "prek==0.6.1",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
     "pytest-asyncio==1.5.0",
-    "ruff==0.17.1",
-    "pyrefly==1.5.1",
+    "ruff==0.17.7",
+    "pyrefly==1.5.3",
 ]
 
 [build-system]
