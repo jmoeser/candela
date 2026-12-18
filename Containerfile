@@ -7,7 +7,7 @@ RUN python -c "import pip; v=tuple(int(p) for p in pip.__version__.split('.')[:3
 WORKDIR /app
 
 # Install uv. Tag and digest stay in lockstep with aqua.yaml and CI setup-uv.
-COPY --from=ghcr.io/astral-sh/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af /uv /usr/local/bin/uv
+COPY --from=ghcr.io/astral-sh/uv:0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f /uv /usr/local/bin/uv
 
 # Copy dependency manifests first for layer caching
 COPY pyproject.toml uv.lock ./
