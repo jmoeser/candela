@@ -6,15 +6,15 @@ requires-python = ">=3.14"
 dependencies = [
     "aiosqlite==0.22.1",
     "alembic==1.20.1",
-    "apscheduler==3.11.3",
+    "apscheduler==3.11.4",
     "asyncpg==0.32.0",
-    "fastapi==0.167.0",
+    "fastapi==0.168.5",
     "httpx==0.29.0",
     "jinja2==3.1.6",
     "pydantic-settings==2.16.4",
-    "python-multipart==0.0.34",
+    "python-multipart==0.0.37",
     "itsdangerous==2.2.0",
-    "uvicorn[standard]==0.56.0",
+    "uvicorn[standard]==0.58.0",
 ]
 
 [dependency-groups]
@@ -24,7 +24,7 @@ dev = [
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
     "pytest-asyncio==1.5.0",
-    "ruff==0.17.7",
+    "ruff==0.17.8",
     "pyrefly==1.5.3",
 ]
 
